@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda - Dota 2</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-papwq...tuhash..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="shortcut icon" href="imagenes/4.webp" type="image/x-icon">
+  <style>
+    .dropdown-hover:hover .dropdown-menu {
+      display: block;
+      margin-top: 0;
+    }
+
+
+    .card-hover {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .precio-hover {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.85);
+      color: #ffc107;
+      text-align: center;
+      padding: 12px 0;
+      font-weight: bold;
+      font-size: 1.1rem;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .card-hover:hover .precio-hover {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">
+      Dota 2
+    </a>
+
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="nosotros.html">Nosotros</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="tienda.html">Tienda</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle"
+             href="#"
+             id="navbarDropdown"
+             role="button"
+             data-bs-toggle="dropdown"
+             aria-expanded="false">
+            Más
+          </a>
+
+          <ul class="dropdown-menu dropdown-menu-end"
+              aria-labelledby="navbarDropdown">
+            <li>
+              <a class="dropdown-item" href="blog.html">Blog</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="noticias.html">Noticias</a>
+            </li>
+          </ul>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Tienda Dota 2</h2>
+
+  <ul class="nav nav-tabs justify-content-center">
+    <li class="nav-item">
+      <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#skins">Skins</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#sets">Sets</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" data-bs-toggle="tab" data-bs-target="#arcanas">Arcanas</button>
+    </li>
+  </ul>
+
+  <div class="tab-content mt-4">
+
+    <div class="tab-pane fade show active" id="skins">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card card-hover h-100">
+            <img src="imagenes/1.jpg" class="card-img-top img-fluid">
+            <div class="card-body text-center">
+              <h5 class="card-title">Skin Legendaria</h5>
+              <p class="card-text">Skin exclusiva para héroes.</p>
+            </div>
+            <div class="precio-hover">S/ 49.90</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="sets">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card card-hover h-100">
+            <img src="imagenes/4.webp" class="card-img-top img-fluid">
+            <div class="card-body text-center">
+              <h5 class="card-title">Set Épico</h5>
+              <p class="card-text">Set completo para héroes.</p>
+            </div>
+            <div class="precio-hover">S/ 89.90</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="arcanas">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card card-hover h-100">
+            <img src="imagenes/5.webp" class="card-img-top img-fluid">
+            <div class="card-body text-center">
+              <h5 class="card-title">Arcana Exclusiva</h5>
+              <p class="card-text">Arcana edición limitada.</p>
+            </div>
+            <div class="precio-hover">S/ 129.90</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <footer class="bg-light py-3 mt-4">
+    <div class="container text-center">
+      <p>&copy;Evaluacion integral ISIL 2025-II.</p>
+    </div>
+  </footer>
+
+      <footer>
+        <p>© 2025 Curos de diseño y desarrollo web</p>
+        <div class="social-icons">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://tiktok.com" target="_blank"><img src="" alt=""><i class="fab fa-tiktok"></i></a>        
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
